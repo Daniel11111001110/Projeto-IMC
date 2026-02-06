@@ -1,8 +1,12 @@
 let botao = document.querySelector("#calcular-btn");
 
-botao.addEventListener("click", (event) => {
-  event.preventDefault();
+document.addEventListener("keydown", (event) => {
+  if (event.key === "Enter") {
+    botao.click();
+  }
+});
 
+function clickBtn() {
   let nome = document.querySelector("#nome");
   let altura = document.querySelector("#altura");
   let peso = document.querySelector("#peso");
@@ -12,13 +16,27 @@ botao.addEventListener("click", (event) => {
   peso = peso.value;
 
   calcular(nome, altura, peso);
-});
+}
 
 const calcular = (nome, altura, peso) => {
-  let resultado = document.querySelector("#resultado");
   let contemTodasLetras = /^[A-Za-z]+$/.test(nome);
 
+  nome = nome
+    .toLowerCase()
+    .split(" ")
+    .map(
+      (nomeEditado) =>
+        nomeEditado.charAt(0).toUpperCase() + nomeEditado.slice(1),
+    )
+    .join(" ");
+
   let imc = (peso / altura ** 2).toFixed(2);
+
+  condicaoIMC(imc, nome, contemTodasLetras, peso, altura);
+};
+
+const condicaoIMC = (imc, nome, contemTodasLetras, peso, altura) => {
+  let resultado = document.querySelector("#resultado");
 
   if (!nome || !contemTodasLetras || !peso || !altura) {
     resultado.innerHTML =
