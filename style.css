@@ -1,0 +1,139 @@
+@import url("https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap");
+
+* {
+  margin: 0;
+  padding: 0;
+  border: none;
+  font-family: "montserrat", sans-serif;
+}
+.container-principal {
+  max-width: 100vh;
+  height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.container {
+  width: 400px;
+  height: 500px;
+  background-color: rgb(245, 144, 22);
+  margin: 0 auto;
+  border-radius: 20px;
+  box-shadow:
+    2px 2px 4px lightslategray,
+    -2px 2px 4px lightslategray,
+    2px -2px 4px lightslategray,
+    -2px -2px 4px lightslategray;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+.title-div {
+  border-bottom: 3px solid black;
+  width: 400px;
+  text-align: center;
+  margin-top: 16px;
+  margin-bottom: 30px;
+  font-size: 20px;
+}
+
+.input {
+  display: flex;
+  width: 300px;
+  height: 50px;
+  justify-content: space-between;
+  text-align: center;
+  margin-bottom: 15px;
+}
+.input input {
+  width: 200px;
+  height: 35px;
+  font: bold 1.5rem serif;
+}
+.input label {
+  font-family: "Playfair Display", serif;
+  font: bold 1.5rem serif;
+  font-size: 22px;
+  display: flex;
+  align-items: center;
+}
+
+.nome {
+  width: 200px;
+  padding: 10px;
+  margin-bottom: 10px;
+  border-radius: 5px;
+  text-align: center;
+  outline: none;
+}
+
+.altura {
+  width: 200px;
+  padding: 10px;
+  margin-bottom: 10px;
+  border-radius: 5px;
+  text-align: center;
+  outline: none;
+}
+
+.peso {
+  width: 200px;
+  padding: 10px;
+  margin-bottom: 10px;
+  border-radius: 4px;
+  text-align: center;
+  outline: none;
+}
+
+.botao {
+  width: 300px;
+  height: 40px;
+  padding: 10px;
+  margin-bottom: 10px;
+  outline: none;
+  border-radius: 5px;
+  color: rgb(245, 144, 22);
+  font-size: 18px;
+  font: bold 1.2rem serif;
+  background-color: black;
+  cursor: pointer;
+}
+.resultado {
+  width: 300px;
+  height: 180px;
+  background-color: black;
+  color: rgb(245, 144, 22);
+  margin-bottom: 16px;
+  margin-top: 10px;
+  border-radius: 5px;
+  box-shadow:
+    2px 2px 4px gold,
+    -2px 2px 4px gold,
+    2px -2px 4px gold,
+    -2px -2px 4px gold;
+  box-sizing: border-box;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+#resultado {
+  text-align: center;
+  font-family: "Playfair Display", serif;
+}
+.sombra:hover {
+  box-shadow:
+    inset 1px 1px 3px lightslategray,
+    inset -1px 1px 3px lightslategray,
+    inset 1px -1px 3px lightslategray,
+    inset -1px -1px 3px lightslategray;
+}
+
+.botao:hover {
+  box-shadow:
+    1px 2px 3px lightslategray,
+    -1px 2px 3px lightslategray,
+    1px -2px 3px lightslategray,
+    -1px -2px 3px lightslategray;
+}

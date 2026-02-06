@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="pt-br">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="style.css" />
+    <link
+      rel="shortcut icon"
+      href="img/weight-scale-solid-full (1).png"
+      type="image/x-icon"
+    />
+    <title>IMC</title>
+  </head>
+  <body>
+    <div class="container-principal">
+      <div class="container">
+        <div class="title-div"><h1 class="title">Calculadora - IMC</h1></div>
+        <div class="input">
+          <label class="nome-lb">Nome:</label>
+          <input
+            type="text"
+            class="nome sombra"
+            id="nome"
+            placeholder="Digite aqui seu nome"
+          />
+        </div>
+
+        <div class="input">
+          <label class="altura-lb">Altura:</label>
+          <input
+            type="number"
+            class="altura sombra"
+            id="altura"
+            placeholder="Digite aqui sua altura"
+          />
+        </div>
+
+        <div class="input">
+          <label class="peso-lb">Peso:</label
+          ><input
+            type="number"
+            class="peso sombra"
+            id="peso"
+            placeholder="Digite aqui seu peso"
+          />
+        </div>
+
+        <div class="input">
+          <button class="botao" id="calcular-btn">Calcular</button>
+        </div>
+
+        <div class="resultado"><h3 id="resultado"></h3></div>
+      </div>
+    </div>
+    <script src="script.js"></script>
+  </body>
+</html>
